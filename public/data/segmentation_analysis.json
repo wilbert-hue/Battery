@@ -1,28 +1,47 @@
 {
   "Global": {
-    "By Type": {
-      "Sub-Normothermic Perfusion (20–34°C)": {},
-      "Warm or Normothermic Perfusion (35–37°C)": {}
+    "By Battery Technology": {
+      "Lithium-based Batteries": {
+        "Lithium-Ion (Li-ion) Batteries": {},
+        "Lithium-Polymer (LiPo) Batteries": {},
+        "Solid-State Lithium Batteries": {},
+        "Others (Lithium-Fe (LiFe) Batteries, Lithium-Sulfur (Li-S) Batteries, etc.)": {}
+      },
+      "Nickel-based Batteries": {
+        "Nickel-Cadmium (NiCd) Batteries": {},
+        "Nickel-Metal Hydride (NiMH) Batteries": {}
+      },
+      "Hydrogen Fuel Cell Hybrid": {},
+      "Others (Sodium Ion, etc.)": {}
     },
-    "By Organ Type": {
-      "Liver": {},
-      "Heart": {},
-      "Lung": {},
-      "Kidney": {},
-      "Others (Pancreas, Small bowel / Intestine, Composite Tissues / Limb Perfusion (emerging use cases))": {}
+    "By Component": {
+      "Battery Cells": {},
+      "Battery Management System (BMS)": {},
+      "Connectors & Wiring Systems": {},
+      "Battery Housing & Enclosures": {},
+      "Charging & Power Management Components": {}
     },
-    "Application / Use Case": {
-      "Organ Preservation": {},
-      "Viability Assessment": {},
-      "Physiologic Transport": {},
-      "Reconditioning Marginal Organs": {},
-      "Others (Research Use / Protocol development)": {}
+    "By Battery Capacity": {
+      "Below 3000 mAh": {},
+      "3000 to 5000 mAh": {},
+      "5000 to 10000 mAh": {},
+      "Above 10000 mAh": {}
     },
-    "By End User": {
-      "Hospitals & Clinics": {},
-      "Specialty Clinic/Centers": {},
-      "Transplant Centers": {},
-      "Others (Research Institutes/Centers, Organ Procurement Organizations, etc.)": {}
+    "By Drone Type": {
+      "Fixed-wing Drones": {},
+      "Rotary-wing Drones": {},
+      "Hybrid VTOL (Vertical Take-Off and Landing) Drones": {}
+    },
+    "By End-use Industry": {
+      "Military & Defense": {},
+      "Agriculture": {},
+      "Logistics & Delivery": {},
+      "Infrastructure Inspection & Surveying": {},
+      "Others (Media & Entertainment, Public Safety & Law Enforcement, etc.)": {}
+    },
+    "By Sales Channel": {
+      "Aftermarket": {},
+      "OEMs": {}
     },
     "By Region": {
       "North America": {
